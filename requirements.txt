@@ -1,0 +1,10 @@
+FastAPI
+uvicorn
+SQLAlchemy
+pydantic
+mysqlclient
+alembic
+python-dotenv
+requests
+geopy
+passlib[bcrypt]
